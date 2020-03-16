@@ -4,3 +4,4 @@ Subpage implementation normally includes two files. E.g. if a subpage is named `
 
 Common scripts are included in `htdocs/default.html`.
 
+Authentication related routines are gathered in the `Auth` class, implemented in `htdocs/auth.js` and instantiated as `auth` global variable.

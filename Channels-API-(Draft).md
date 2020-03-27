@@ -35,6 +35,7 @@ Channels API
 					"cid": "<cid>",
 					"iid": "<iid>", // except initial revision
 					"val": <val>, // except deleted
+					"meta": {<meta>}, // optional
 					"rev": "<rev>", // except initial revision
 				},
 				"usig": "<user signature>"
